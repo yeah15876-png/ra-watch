@@ -1,0 +1,14 @@
+[
+ {"name":"식약처 행정예고","region":"국내","cat":"규정","kind":"rss","url":"http://www.mfds.go.kr/www/rss/brd.do?brdId=data0009"},
+ {"name":"식약처 고시","region":"국내","cat":"규정","kind":"rss","url":"http://www.mfds.go.kr/www/rss/brd.do?brdId=data0005"},
+ {"name":"식약처 공고","region":"국내","cat":"규정","kind":"rss","url":"http://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0004"},
+ {"name":"식약처 최근 개정 법령","region":"국내","cat":"규정","kind":"rss","url":"http://www.mfds.go.kr/www/rss/brd.do?brdId=data0008"},
+ {"name":"식약처 민원인안내서","region":"국내","cat":"가이드라인","kind":"rss","url":"http://www.mfds.go.kr/www/rss/brd.do?brdId=data0011"},
+ {"name":"식약처 안전성 서한","region":"국내","cat":"안전성","kind":"rss","url":"http://www.mfds.go.kr/www/rss/brd.do?brdId=seohan001"},
+ {"name":"식약처 보도자료","region":"국내","cat":"뉴스","kind":"rss","url":"http://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0021"},
+ {"name":"FDA What's New: Drugs","region":"해외","cat":"가이드라인","kind":"rss","url":"https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drugs/rss.xml"},
+ {"name":"FDA 규칙 (Federal Register)","region":"해외","cat":"규정","kind":"fedreg"},
+ {"name":"EMA (뉴스 검색)","region":"해외","cat":"가이드라인","kind":"rss","url":"https://news.google.com/rss/search?q=site:ema.europa.eu+guideline&hl=en&gl=US&ceid=US:en"},
+ {"name":"뉴스: 의약품 허가·규제","region":"국내","cat":"뉴스","kind":"rss","url":"https://news.google.com/rss/search?q=식약처+의약품+허가+규정&hl=ko&gl=KR&ceid=KR:ko"},
+ {"name":"뉴스: 의약품 제도 개정","region":"국내","cat":"뉴스","kind":"rss","url":"https://news.google.com/rss/search?q=의약품+개정+고시+입법예고&hl=ko&gl=KR&ceid=KR:ko"}
+]
