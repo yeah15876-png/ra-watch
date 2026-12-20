@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 10:13",
+ "generated": "2026-12-21 07:33",
  "errors": [
   "식약처 행정예고: <urlopen error timed out>",
   "식약처 고시: <urlopen error timed out>",
@@ -1063,6 +1063,32 @@
    "effective_date": null,
    "stage": "가이드라인",
    "id": "31831df423b5",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "ICH Q3D Elemental impurities - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNejlUdUtvRmw0VGtja0hfQVIzWkhaamgtZ2t6Z0dGdU1DU3I0UUJHTHhiazVST1F3NGhsVmg3d0ZXT1pDclZMa3FLWnVrVU9CMVlaQnV3Z3YwZExSUEJyQXNmYjNxYWdJOUh2NmlXSEZHMXlRN1ltYTlGY1FRdzJKYldDQ3FuQQ?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "84ad70f14265",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "ICH Q10 Pharmaceutical quality system - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0s5dXVFQmhaQnhLN3VBWjVmaktvYzZWQUJIcDVnSE1FSG83d2VMcVY2aUU1Sk1fNlA0eVlJMWc2aE5kNUtMaXJTUjZKOXpZeFJNVlpHQl9jMHdzZTlpT3FWTy1Uel9OOENESEwyUXVRTno0dnMxRzkzSW1JeW5tZENub281S2dUR1huRGdUVXBUUQ?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "4dfcd391acc6",
    "source": "EMA (뉴스 검색)",
    "region": "해외",
    "cat": "가이드라인"
