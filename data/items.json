@@ -1,11 +1,25 @@
 {
- "generated": "2026-12-23 10:51",
+ "generated": "2026-12-24 11:02",
  "errors": [
   "FDA What's New: Drugs: HTTP Error 404: Not Found",
+  "EMA (뉴스 검색): HTTP Error 429: Too Many Requests",
   "뉴스: 의약품 허가·규제: 'ascii' codec can't encode characters in position 18-20: ordinal not in range(128)",
   "뉴스: 의약품 제도 개정: 'ascii' codec can't encode characters in position 18-20: ordinal not in range(128)"
  ],
  "items": [
+  {
+   "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
+   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure",
+   "summary": "The Food and Drug Administration (FDA) is classifying the anal fistula closure device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of …",
+   "pub": "2026-12-23",
+   "comment_deadline": null,
+   "effective_date": "2026-12-23",
+   "stage": "시행",
+   "id": "01148f4e4a2d",
+   "source": "FDA 규칙 (Federal Register)",
+   "region": "해외",
+   "cat": "규정"
+  },
   {
    "title": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
    "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen",
@@ -3711,6 +3725,97 @@
    "source": "EMA (뉴스 검색)",
    "region": "해외",
    "cat": "가이드라인"
+  },
+  {
+   "title": "「건강기능식품에 관한 법률」 일부개정법률(안) 입법예고(식약처 공고 제2026-600호)",
+   "link": "https://www.mfds.go.kr/brd/m_209/view.do?seq=44349",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "입법예고",
+   "id": "01d553c44aa6",
+   "source": "식약처 행정예고",
+   "region": "국내",
+   "cat": "규정"
+  },
+  {
+   "title": "우수 관리체계 인증 대행기관 모집 공고",
+   "link": "https://www.mfds.go.kr/brd/m_76/view.do?seq=16425",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "",
+   "id": "0b797f397769",
+   "source": "식약처 공고",
+   "region": "국내",
+   "cat": "규정"
+  },
+  {
+   "title": "2027년도 제1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고",
+   "link": "https://www.mfds.go.kr/brd/m_76/view.do?seq=16424",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "",
+   "id": "c67a5a762d81",
+   "source": "식약처 공고",
+   "region": "국내",
+   "cat": "규정"
+  },
+  {
+   "title": "의료기기 GMP 심사원 교육ㆍ훈련기관 지정 공고",
+   "link": "https://www.mfds.go.kr/brd/m_76/view.do?seq=16423",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "",
+   "id": "ce417b099df2",
+   "source": "식약처 공고",
+   "region": "국내",
+   "cat": "규정"
+  },
+  {
+   "title": "비임상시험실시기관(의약품 분야) 지정현황 공고(2026.12.23. 기준)",
+   "link": "https://www.mfds.go.kr/brd/m_76/view.do?seq=16422",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "",
+   "id": "e34c5a384eae",
+   "source": "식약처 공고",
+   "region": "국내",
+   "cat": "규정"
+  },
+  {
+   "title": "의약외품 영업자 회수 가이드라인",
+   "link": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16059",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "65bedc089d9d",
+   "source": "식약처 민원인안내서",
+   "region": "국내",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "[보도참고] 알레르기 유발물질 미표시 '절임식품' 회수 조치",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50633",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "",
+   "id": "1173995792f8",
+   "source": "식약처 보도자료",
+   "region": "국내",
+   "cat": "뉴스"
   }
  ]
 }
