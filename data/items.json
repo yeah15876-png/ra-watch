@@ -1,8 +1,7 @@
 {
- "generated": "2026-12-24 11:02",
+ "generated": "2026-12-25 10:58",
  "errors": [
   "FDA What's New: Drugs: HTTP Error 404: Not Found",
-  "EMA (뉴스 검색): HTTP Error 429: Too Many Requests",
   "뉴스: 의약품 허가·규제: 'ascii' codec can't encode characters in position 18-20: ordinal not in range(128)",
   "뉴스: 의약품 제도 개정: 'ascii' codec can't encode characters in position 18-20: ordinal not in range(128)"
  ],
@@ -659,7 +658,7 @@
    "cat": "가이드라인"
   },
   {
-   "title": "Guideline on risk assessment of medicinal products in human reproduction and breastfeeding: from data to product information | EMA - European Medicines Agency (EMA)",
+   "title": "Guideline on risk assessment of medicinal products in human reproduction and breastfeeding: from data to product information - European Medicines Agency (EMA)",
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUC1kRUlyVzlneGRUX2FmU0JTNnVmZ296UjBCN29pNFBNeldxbFBsSk82MERVWWFJaVdLUEQxX3pwVWFLY0dmLWl1RXpwVWlCcUFpR1NFYkhYNmw0bFhvZUlyNWk3U2htQnVWVFJvQzc5emVLVmxENFQ1N2k3Y1YySWZwdXpVUDNaUjI1R1VuY2swVzdGb3RycTBuUF9tX0otT2FHNUEyZ3B1YXQtZ3R6VHZDSlp0T2FMSnYwZ0l3YldIQXRZT01oNmQ3QVNSV2VIczMxbzVBUlVLcjdJMG9WNS1tREJ4cW1CMnJxVFNaYlFiZTNFc25ydy1CU3F1NXhWMWQxTkhhQ1JpWkNjeTN0QnVuYXU?oc=5",
    "summary": "",
    "pub": null,
@@ -3816,6 +3815,162 @@
    "source": "식약처 보도자료",
    "region": "국내",
    "cat": "뉴스"
+  },
+  {
+   "title": "「식품 및 축산물 안전관리인증기준」 고시전문(제2026-101호, 2026.12.24.)",
+   "link": "https://www.mfds.go.kr/brd/m_211/view.do?seq=15002",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "고시",
+   "id": "2be384afba20",
+   "source": "식약처 고시",
+   "region": "국내",
+   "cat": "규정"
+  },
+  {
+   "title": "「식품 및 축산물 안전관리인증기준」 일부개정고시(제2026-101호, 2026.12.24.)",
+   "link": "https://www.mfds.go.kr/brd/m_207/view.do?seq=15226",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "제·개정 고시",
+   "id": "fe2e9b56fcb5",
+   "source": "식약처 최근 개정 법령",
+   "region": "국내",
+   "cat": "규정"
+  },
+  {
+   "title": "의료기기 영업자 회수 보고 가이드라인",
+   "link": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16063",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "9ee01243b407",
+   "source": "식약처 민원인안내서",
+   "region": "국내",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "부산식약청과 함께하는 시험검사기관 교육 참여 안내서",
+   "link": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16062",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "361f1eae9098",
+   "source": "식약처 민원인안내서",
+   "region": "국내",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "첨단재생바이오법 자주묻는 질의응답집(인체세포등 관리업 분야)",
+   "link": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16061",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "",
+   "id": "d660cf20d745",
+   "source": "식약처 민원인안내서",
+   "region": "국내",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "고위험성감염체 체외진단시약 성능평가 가이드라인",
+   "link": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16060",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "5ea4bd9d0482",
+   "source": "식약처 민원인안내서",
+   "region": "국내",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "ICH Q2(R2) Guideline on validation of analytical procedures_Step 5 - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0xJa2ZCNnF1RkxIMDB0NWRpQzl5cGxmdXE3TkJ0NkJfa3ZLaFAtUmMxUlZTaFYycFQ5UEJzLUoxSEdNeHFXN1ZrWXQ3Tm5FWUluX04tdmFCYWZwU0dYVDMwZHllZE1sRVNWQ2JaRDN6eEJtbW9Ncm0tX2hLcWZuVU1MdjRHQTQ1YWZYUVJPcHAxUzhxXy1mYWJnTFBsamdLcGcyRTlRakNFWHp5cjl0WjI1UFpaWHJUN3pLTXItMUxkY1QwbUVPTGp1MWJxV1d3S2c?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "a03b7efc3060",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "ICH E20 adaptive designs for clinical trials - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlhMc1BOWm5SZk95QUh2dWRVUnVHaFZjTFVCWE1OZWFPQ2tRa0xya0UxQjY2T2VVUklTUU1UWmFJVHdqel9LYW1QMHRSZnNhV2hqdlJ1SUFLY1NuUWltN1ZyM2JXZ1UzbGdIYUswZmttbU4yVXo2QVJtRjJsc0xpZ1l5clluMlFYX2RURnd2QTJuYlh3aUE?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "acd31b64f565",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "ICH Q9 Quality risk management - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbTIteldvT0VnNVY0VUdqYTh2eVRQMk9rSHNQZTRpZTJmajZtc2w2cldiNlVWWWV6YnJDOHo5ZF8xVmRiY2VkdTlwNmtTdnpwSnQyVmV1WjdnV3J0RUVVYjM2R0IzT2N5Vm8wdGxQNEtSa3VodGVGbTQzdjdTVTh1S2plNlZMcDZi?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "2e87e3aaa792",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "ICH E9 statistical principles for clinical trials - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnp6QzhCUk9tOTRzWUZSSVJaYTNuV2JSU3VkVE1rOWJWRXRtVUN0MlVUZ3M0aUFSMnNfMWltUWgtVFVWR2tfU3lnLWE2U2VNSzJPMWQ1WmRwOGp6RFE5aXp0WnVqNzN6dnVTN0xfLS15OHItdlNWLXIwaDNrUXVuQnFTQlJyRW9LRXk4aGl6ckRTNnRPejd1OHJ6ZjY?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "ad08eed806bf",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "Similar medicinal products containing somatropin (Annex to guideline on similar biological medicinal products containing biotechnology-derived proteins as active substance: non-clinical and clinical issues) - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPc3J1QmtVZ2J1OEFUUzRTSWRMWXBBbTFDWmQwTm5IdG1Eb3pGMmF4YlNkVzRqdWdvdm9ZTWxwSldHMWFpcVNiNndCNnljM0NOVVdEVUhqQ2tkM29CN0FNV0hiNHRIcl8tejN3cTRpMWVUVFN0aHVHQTRtcU9kT04xUEpFTENveFJ4dmw1TDVNeXFiRGg4OVVRNDlvdWJrYnZCaDZjanplc1JiOXJ5T2w1bkhibC1Kbk5UcjM5ZzVZTU1kTGl5Mk9ZRUpUaEZrMmlOTF9Pcl8tUjBRRjcxaTkzazJia0x1WEZRSTU1c2o3dFBuR2pCWkVpckZJYVpGaF9KcDVZSnNvS1NGeE1OQkh3UjhLWGxUUi02UktjamVITzZ2X2pKTTdDajFrYXFsUkpBWXBDR3RuM04tWTE2OF92bUJIMWxTWjlabV9IVG56RE55OERScGNFUU5UakJWZw?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "4186cb9acfc1",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "User safety for pharmaceutical veterinary medicinal products - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS3BvUGtyT2Z4b2FsQ284a1R4clVmVHN6TkFDLVBCZzN1U1ROYXI0NWdzQlJIZTF3eXhtMGNiWG9XclZ4dWRCOFdOaTBQbk84V2xSSDRVb25wajVzaDBnWFlRVzY3S3ZPdkcwM1NyUWhRcHBHLUNPajVGWDFyeEFzV3p1WVlYODBtT3FRUW9TU25YQnJIeVlXb1NyVUR5TzNlQ2tVNWhGQzduUlE?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "6664d2d7dece",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
   }
  ]
 }
