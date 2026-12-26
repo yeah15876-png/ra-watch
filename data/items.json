@@ -1,7 +1,14 @@
 {
- "generated": "2026-12-25 10:58",
+ "generated": "2026-12-26 10:58",
  "errors": [
-  "FDA What's New: Drugs: HTTP Error 404: Not Found",
+  "식약처 행정예고: <urlopen error timed out>",
+  "식약처 고시: <urlopen error timed out>",
+  "식약처 공고: <urlopen error timed out>",
+  "식약처 최근 개정 법령: <urlopen error timed out>",
+  "식약처 민원인안내서: <urlopen error timed out>",
+  "식약처 안전성 서한: <urlopen error timed out>",
+  "식약처 보도자료: <urlopen error timed out>",
+  "FDA What's New: Drugs: HTTP Error 401: Unauthorized",
   "뉴스: 의약품 허가·규제: 'ascii' codec can't encode characters in position 18-20: ordinal not in range(128)",
   "뉴스: 의약품 제도 개정: 'ascii' codec can't encode characters in position 18-20: ordinal not in range(128)"
  ],
@@ -3968,6 +3975,19 @@
    "effective_date": null,
    "stage": "가이드라인",
    "id": "6664d2d7dece",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "ICH E11(R1) guideline on clinical investigation of medicinal products in the pediatric population - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU1V4NHdlbnc2RnZ4ZTI0ZkNtRFVSSXhzeWlibUY1MmYySWY4czN3YjFCRFNWWTlBMkhQV3hUbkF4UkE3QVNPVjlwcVlzUldkSVJMVEtiaXRFZG9nMU1abnVZRS1PcjZQcG4yMTl6cEU3NlBpSllwSC1BcHpvejJEdGZqQk1NRmQweGR0VWpBZEpRSzZQakJpWG81eDFwejdsTmdsd0RVUHJzMXFwVzlxWnFXajhKbWItNENTRDJ4TzVBQ3JiejFfYkJWaV90UQ?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "3eeb6331b20b",
    "source": "EMA (뉴스 검색)",
    "region": "해외",
    "cat": "가이드라인"
