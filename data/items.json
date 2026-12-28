@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 10:06",
+ "generated": "2026-12-28 10:47",
  "errors": [
   "FDA What's New: Drugs: HTTP Error 404: Not Found",
   "뉴스: 의약품 허가·규제: 'ascii' codec can't encode characters in position 18-20: ordinal not in range(128)",
@@ -3994,6 +3994,32 @@
    "effective_date": null,
    "stage": "가이드라인",
    "id": "cb62e7b32931",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "급식 자율영양표시, 더 쉽고 더 편리하게",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50634",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "",
+   "id": "328dfd7cffe1",
+   "source": "식약처 보도자료",
+   "region": "국내",
+   "cat": "뉴스"
+  },
+  {
+   "title": "Homepage of the European Medicines Agency - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xRmJSN2pLVkI2eDBkVkZocll3RDVETGpSUUY0UGpfTGVzelctYVJicnJsVWJScXJzSkRwUGZOdGxvVUd1RFhQc3F2Y2Ntdw?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "",
+   "id": "83a70daa8a04",
    "source": "EMA (뉴스 검색)",
    "region": "해외",
    "cat": "가이드라인"
