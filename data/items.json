@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 11:19",
+ "generated": "2027-01-02 11:19",
  "errors": [
   "FDA What's New: Drugs: HTTP Error 404: Not Found",
   "뉴스: 의약품 허가·규제: 'ascii' codec can't encode characters in position 18-20: ordinal not in range(128)",
@@ -5151,6 +5151,32 @@
    "effective_date": null,
    "stage": "가이드라인",
    "id": "de2e29c6c7ea",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "Quality and equivalence of locally applied, locally acting cutaneous products - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3JIQm1iNGUydGZwUFhJZXlBQjhuN0dCaEMxQkd2dFMzQ0FDNVZWZ1JzdkhRaEdmRXpydFNPeHlScEcybkozdXdaVFdiZGs4dlo1NWp1dWFERnJZU2JSckgwVWNnNUdDeU1VSUZWMXFncHU5WHh0RlRrME1Ta2c1SGVtWGhCbmZSeWgyWFFrdWxjR3hrS3UyZTM0ZVZmbThha3ZHY2xnTS1LNVBlLXBwU0RnMHBBcjE0Y1pwRg?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "936fda0328bc",
+   "source": "EMA (뉴스 검색)",
+   "region": "해외",
+   "cat": "가이드라인"
+  },
+  {
+   "title": "ICH Q7 Good manufacturing practice for active pharmaceutical ingredients - Scientific guideline - European Medicines Agency (EMA)",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWmQ2eFJFUUZ3UzFPTjVXdEdMS2VEa0VfTVVlNVotM0FhVnRZcF81WW5mS0FhVmNSSTBhRktBSk93MzktaHJmaXhVbWcwanFIX0xEZlRlSGxhemdYQVJnVnlneXoySUowMnNUUGVvSWF4ZVkxcVhKZ0o4WXhKN1MxbGNLVHBITVhwR3RvbkNMSjZYTUpyMkdYX09EY01vWjhCOXM1WDBEY1ZuOFIxQnFYV3E4QmhBcmlvZWp3?oc=5",
+   "summary": "",
+   "pub": null,
+   "comment_deadline": null,
+   "effective_date": null,
+   "stage": "가이드라인",
+   "id": "5950e74d7cf4",
    "source": "EMA (뉴스 검색)",
    "region": "해외",
    "cat": "가이드라인"
